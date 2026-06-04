@@ -1,0 +1,12 @@
+# Copy this file to qa.tfvars and fill in real values.
+# qa.tfvars is gitignored — never commit it.
+
+aws_profile  = "my-aws-profile"
+project_name = "acme"
+region       = "ap-south-1"
+owner        = "platform-team"
+
+# VPC
+vpc_cidr             = "10.1.0.0/16"
+public_subnet_cidrs  = ["10.1.0.0/20", "10.1.16.0/20", "10.1.32.0/20"]
+private_subnet_cidrs = ["10.1.64.0/20", "10.1.80.0/20", "10.1.96.0/20"]

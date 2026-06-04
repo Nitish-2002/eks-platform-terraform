@@ -1,0 +1,35 @@
+# Terraform state — never commit these
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+
+# Terraform working directory
+.terraform/
+
+# .terraform.lock.hcl is intentionally NOT listed here — commit it.
+# It pins exact provider checksums so all teammates use the same binary.
+
+# Secrets — env-specific tfvars are gitignored; commit only *.tfvars.example
+environments/*.tfvars
+!environments/*.tfvars.example
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Terraform override files (local developer overrides)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI config
+.terraformrc
+terraform.rc
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Backend config files (if you use local backend, for example)
+backend.hcl
